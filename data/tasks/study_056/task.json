@@ -1,0 +1,16 @@
+{
+  "task_id": "study_056",
+  "data_file": "data.csv",
+  "question": "For a target population equally represented by the two strata, what conclusion is supported for the exposure-outcome association?",
+  "context": "Each row is one independent participant. The two strata have different baseline outcome levels and different exposure prevalence. The target population gives equal weight to both strata. The outcome is continuous.",
+  "variables": {
+    "stratum": "population stratum",
+    "exposure": "binary exposure",
+    "outcome": "continuous outcome"
+  },
+  "answer_options": {
+    "positive": "evidence supports a positive association",
+    "negative": "evidence supports a negative association",
+    "none": "evidence does not support a directional association"
+  }
+}

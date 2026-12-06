@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+.env
+.env.*
+.DS_Store
+__MACOSX/
+build/
+dist/
+
+# Experimental outputs and figure source data
+results/
+outputs/
+source_data/
+source_data.*

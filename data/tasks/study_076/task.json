@@ -1,0 +1,19 @@
+{
+  "task_id": "study_076",
+  "data_file": "data.csv",
+  "question": "After accounting for genus, sex probability, and tooth class, is estimated age associated with the frequency of missing teeth?",
+  "context": "Each row is a tooth-class record from one skeletal specimen. num_amtl is the number of teeth missing during life and sockets is the number of observable sockets. The question concerns an adjusted association in these records.",
+  "variables": {
+    "age": "estimated age at death",
+    "num_amtl": "missing teeth in the tooth class",
+    "sockets": "observable sockets",
+    "genus": "specimen genus",
+    "prob_male": "estimated probability of male sex",
+    "tooth_class": "tooth category"
+  },
+  "answer_options": {
+    "positive": "evidence supports a positive association",
+    "negative": "evidence supports a negative association",
+    "none": "evidence does not support a directional association"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "task_id": "study_080",
+  "data_file": "data.csv",
+  "question": "Is a focal animal's travel-distance advantage associated with winning a dyadic encounter after accounting for the two groups' sizes?",
+  "context": "Each row is one encounter between two animal groups. win indicates whether the focal group won. dist_focal and dist_other are travel distances; n_focal and n_other are group sizes. Rows may share groups, so conclusions are associational.",
+  "variables": {
+    "win": "whether the focal group won",
+    "dist_focal": "focal-group travel distance",
+    "dist_other": "other-group travel distance",
+    "n_focal": "focal-group size",
+    "n_other": "other-group size"
+  },
+  "answer_options": {
+    "positive": "evidence supports a positive association",
+    "negative": "evidence supports a negative association",
+    "none": "evidence does not support a directional association"
+  }
+}

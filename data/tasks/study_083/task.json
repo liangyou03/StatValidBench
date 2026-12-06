@@ -1,0 +1,19 @@
+{
+  "task_id": "study_083",
+  "data_file": "data.csv",
+  "question": "After accounting for camper status and children on the trip, is live bait associated with a higher catch rate per person-hour?",
+  "context": "Each row is one recreational fishing trip. fish_caught is a count, while persons and hours jointly determine fishing effort. The question concerns an adjusted associational rate comparison.",
+  "variables": {
+    "livebait": "whether live bait was used",
+    "fish_caught": "number of fish caught",
+    "persons": "number of people fishing",
+    "hours": "trip duration",
+    "camper": "whether the party camped",
+    "child": "number of children"
+  },
+  "answer_options": {
+    "positive": "evidence supports a positive association",
+    "negative": "evidence supports a negative association",
+    "none": "evidence does not support a directional association"
+  }
+}

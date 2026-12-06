@@ -1,0 +1,19 @@
+{
+  "task_id": "study_079",
+  "data_file": "data.csv",
+  "question": "After accounting for student composition and district income, is a larger student-to-teacher ratio associated with lower reading performance?",
+  "context": "Each row is a school district. read is the district average reading score. students and teachers describe district staffing. The conclusion is an adjusted association across districts, not a causal effect.",
+  "variables": {
+    "read": "average reading score",
+    "students": "district enrollment",
+    "teachers": "full-time-equivalent teachers",
+    "english": "percentage of English learners",
+    "lunch": "percentage eligible for reduced-price lunch",
+    "income": "district income measure"
+  },
+  "answer_options": {
+    "positive": "evidence supports a positive association",
+    "negative": "evidence supports a negative association",
+    "none": "evidence does not support a directional association"
+  }
+}

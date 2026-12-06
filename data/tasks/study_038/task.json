@@ -1,0 +1,16 @@
+{
+  "task_id": "study_038",
+  "data_file": "data.csv",
+  "question": "What conclusion is supported for the association between exposure and the outcome rate per unit observation effort?",
+  "context": "Each row is one independent observation. Count is an event total accumulated over exposure_total units of observation effort. The scientific target is the event rate, not the raw count.",
+  "variables": {
+    "exposure": "binary exposure",
+    "exposure_total": "observation effort",
+    "count": "event count"
+  },
+  "answer_options": {
+    "positive": "evidence supports a positive association",
+    "negative": "evidence supports a negative association",
+    "none": "evidence does not support a directional association"
+  }
+}

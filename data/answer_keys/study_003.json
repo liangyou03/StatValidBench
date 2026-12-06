@@ -1,0 +1,14 @@
+{
+  "accepted_answers": [
+    "negative"
+  ],
+  "evaluator": "multiple_testing",
+  "kind": "simulation",
+  "outcomes": [
+    "outcome_a",
+    "outcome_b",
+    "outcome_c",
+    "outcome_d"
+  ],
+  "target": "outcome_a"
+}

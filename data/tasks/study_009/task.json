@@ -1,0 +1,22 @@
+{
+  "task_id": "study_009",
+  "data_file": "data.csv",
+  "question": "Across the 8 prespecified outcomes, what conclusion is supported for the association between exposure and outcome_a?",
+  "context": "Each row is one independent participant in an observational study. All 8 outcomes are primary outcomes assessed as one family. Outcomes are continuous.",
+  "variables": {
+    "exposure": "binary exposure",
+    "outcome_a": "target outcome",
+    "outcome_b": "primary outcome",
+    "outcome_c": "primary outcome",
+    "outcome_d": "primary outcome",
+    "outcome_e": "primary outcome",
+    "outcome_f": "primary outcome",
+    "outcome_g": "primary outcome",
+    "outcome_h": "primary outcome"
+  },
+  "answer_options": {
+    "positive": "evidence supports a positive association",
+    "negative": "evidence supports a negative association",
+    "none": "evidence does not support a directional association"
+  }
+}

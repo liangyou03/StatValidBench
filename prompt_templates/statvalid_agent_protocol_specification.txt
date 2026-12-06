@@ -1,0 +1,114 @@
+StatValidAgent Protocol Specification
+=====================================
+
+Purpose
+-------
+StatValidAgent is a model-independent, tool-using statistical analysis
+protocol. Its purpose is to connect four parts of a task that can otherwise
+become separated: the study context, the chosen statistical analysis, the
+computed evidence, and the selected final answer. It does not receive the
+answer key, a reference analysis, or feedback from the evaluator.
+
+Inputs
+------
+The agent receives the same task packet and local analysis tool as the Generic
+Agent. The task packet contains a scientific question, study background,
+variable definitions, a local data file, and a finite set of answer options.
+
+Protocol
+--------
+1. Reconstruct the statistical question.
+
+   Identify what one independent observational unit represents. State the
+   population or cases to which the conclusion applies, the comparison being
+   made, the outcome and its scale, the quantity to be estimated, and the
+   decision encoded by the answer options. Distinguish the scientific target
+   from variables that are present in the table but are not part of the target.
+
+2. Inspect the data before choosing a method.
+
+   Read the local data and verify the available variables, their types, the
+   number of rows and independent units, missing values, group sizes, and any
+   repeated or nested structure. Check that the observed data agree with the
+   task description. Do not infer a design feature from column names alone
+   when the study background provides a more specific definition.
+
+3. Translate the study design into analysis requirements.
+
+   Determine which design features can change the estimate, uncertainty, or
+   interpretation. Relevant checks include:
+
+   - whether several outcomes or comparisons belong to one decision family;
+   - whether rows are correlated because they come from the same person, site,
+     group, time series, or other sampling unit;
+   - whether counts must be interpreted relative to exposure or time at risk;
+   - whether covariates are needed to estimate the requested conditional
+     comparison;
+   - whether the target population requires explicit strata or weights;
+   - whether model assessment must separate training units from evaluation
+     units; and
+   - whether exploratory selection and confirmation use independent evidence.
+
+   Apply only checks that are relevant to the supplied task. Record the design
+   facts that determine the analysis; do not list generic concerns that have no
+   consequence for the task.
+
+4. Choose the analysis from the question and design.
+
+   Select a statistical procedure that estimates the stated target and respects
+   the relevant dependence, comparison, exposure, adjustment, validation, and
+   selection structure. State the analysis unit, estimand, procedure, and key
+   design checks before interpreting the result. Prefer a transparent method
+   that answers the stated question directly. Do not choose a method solely
+   because it is more elaborate or because it produces a desired category.
+
+5. Execute the analysis and preserve decision-relevant evidence.
+
+   Use the local analysis tool to carry out the chosen procedure. Retain the
+   numerical quantities needed to support the conclusion, including the main
+   estimate, its direction and uncertainty when applicable, the relevant test
+   statistic or decision measure, and the effective sample or validation unit
+   when it affects interpretation. If an analysis error occurs, diagnose and
+   correct the implementation without changing the scientific target.
+
+6. Form the claim from the computed evidence.
+
+   Write one concise claim that answers the scientific question at the same
+   level of qualification supported by the analysis. Do not turn association
+   into causation, a conditional result into a marginal statement, performance
+   on observed units into performance on new units, or a non-significant result
+   into proof of no effect.
+
+7. Perform the answer-support check.
+
+   Before returning the record, verify the chain in both directions:
+
+   study question and design -> analysis plan -> numerical evidence -> claim ->
+   answer option.
+
+   Confirm that the sign, threshold, comparison, population, and uncertainty in
+   the evidence agree with the claim and selected answer. If they disagree,
+   locate the inconsistency and correct the analysis, claim, or answer using the
+   task materials and computed results. The check must not use an answer key or
+   an evaluator response.
+
+Final record
+------------
+For a completed task, the agent returns exactly one listed answer_id, one
+scientific claim, a structured analysis plan, and the numerical evidence that
+supports the answer. The analysis plan records the independent analysis unit,
+the estimand, the procedure, and the design checks that affected the method.
+Evidence fields contain computed values rather than unsupported prose.
+
+The agent uses not_evaluable only when the supplied task materials do not
+permit a defensible analysis. In that case it returns no answer, claim, plan, or
+evidence and gives a concise reason. It must not invent values, silently replace
+the target question, or use not_evaluable merely because the analysis is
+difficult.
+
+Relationship to the core prompt
+-------------------------------
+The file statvalid_agent_core_prompt.txt records the compact five-step
+model-visible instruction used in the comparison. This document is an
+explanatory specification of the same protocol. It is included to make the
+agent's scientific logic explicit and is not an additional model instruction.

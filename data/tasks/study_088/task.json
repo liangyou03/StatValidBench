@@ -1,0 +1,20 @@
+{
+  "task_id": "study_088",
+  "data_file": "data.csv",
+  "question": "After accounting for recorded financial characteristics, is the demographic indicator black associated with mortgage denial?",
+  "context": "Each row is one mortgage application. deny is a binary decision. The available financial descriptors are observational covariates; the requested statement is associational.",
+  "variables": {
+    "deny": "whether the application was denied",
+    "black": "binary demographic indicator",
+    "female": "binary applicant-gender indicator",
+    "PI_ratio": "payment-to-income ratio",
+    "loan_to_value": "loan-to-value ratio",
+    "bad_history": "adverse credit-history indicator",
+    "consumer_credit": "consumer-credit score category"
+  },
+  "answer_options": {
+    "positive": "evidence supports a positive association",
+    "negative": "evidence supports a negative association",
+    "none": "evidence does not support a directional association"
+  }
+}

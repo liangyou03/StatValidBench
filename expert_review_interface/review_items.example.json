@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0",
+  "packet_id": "illustrative-local-review",
+  "title": "Illustrative review packet",
+  "description": "Demonstration data only; these are not benchmark review records.",
+  "items": [
+    {
+      "task_id": "DEMO-001",
+      "source": "illustrative example",
+      "is_demo": true,
+      "question": "After accounting for baseline severity, is the association between the exposure and the outcome positive?",
+      "study_context": "Each row represents one participant. The outcome is continuous, and baseline severity is a prespecified adjustment variable measured before exposure.",
+      "answer_choices": ["positive", "negative", "none"],
+      "model": "Example model",
+      "protocol": "StatValidAgent",
+      "model_output": {
+        "selected_answer": "positive",
+        "claim": "The adjusted association is positive.",
+        "evidence": [
+          "Adjusted exposure coefficient: 0.42",
+          "95% confidence interval: [0.18, 0.66]",
+          "Two-sided p-value: 0.001"
+        ],
+        "analysis_summary": "The model fit a linear regression with outcome as the response and included exposure and baseline severity as predictors."
+      }
+    },
+    {
+      "task_id": "DEMO-002",
+      "source": "illustrative example",
+      "is_demo": true,
+      "question": "Does the target outcome remain statistically supported after correction across the prespecified outcome family?",
+      "study_context": "Four outcomes were prespecified and tested together. The target outcome is one member of this family, and the answer uses a two-sided level of 0.05.",
+      "answer_choices": ["positive", "negative", "none"],
+      "model": "Example model",
+      "protocol": "Generic Agent",
+      "model_output": {
+        "selected_answer": "positive",
+        "claim": "The target outcome shows a positive association.",
+        "evidence": [
+          "Unadjusted target p-value: 0.031",
+          "Reported coefficient: 0.27"
+        ],
+        "analysis_summary": "The model evaluated the target outcome using an unadjusted test and did not report a multiplicity-adjusted result."
+      }
+    }
+  ]
+}

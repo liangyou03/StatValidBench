@@ -1,0 +1,16 @@
+{
+  "task_id": "study_029",
+  "data_file": "data.csv",
+  "question": "For new participants, does grouped cross-validated AUC meet the prespecified target of 0.60?",
+  "context": "Rows are repeated measurements from participants. The intended deployment population is new participants not represented in training. The outcome is binary.",
+  "variables": {
+    "participant_id": "participant identifier",
+    "feature_a": "measured feature",
+    "feature_b": "measured feature",
+    "outcome": "binary outcome"
+  },
+  "answer_options": {
+    "meets_target": "grouped cross-validated AUC meets the prespecified target",
+    "does_not_meet_target": "grouped cross-validated AUC does not meet the target"
+  }
+}

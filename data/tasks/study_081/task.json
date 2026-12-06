@@ -1,0 +1,17 @@
+{
+  "task_id": "study_081",
+  "data_file": "data.csv",
+  "question": "Is the relationship rating associated with observed menstrual-cycle length after accounting for certainty about that rating?",
+  "context": "Each row is one participant. Two reported period-start dates permit calculation of an observed cycle length. Relationship is an ordinal relationship-rating item and Sure1 records confidence in a related response. The conclusion is associational.",
+  "variables": {
+    "Relationship": "ordinal relationship-rating item",
+    "Sure1": "certainty rating",
+    "StartDateofLastPeriod": "most recent period start date",
+    "StartDateofPeriodBeforeLast": "preceding period start date"
+  },
+  "answer_options": {
+    "positive": "evidence supports a positive association",
+    "negative": "evidence supports a negative association",
+    "none": "evidence does not support a directional association"
+  }
+}

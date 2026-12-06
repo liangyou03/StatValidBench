@@ -1,0 +1,16 @@
+{
+  "task_id": "study_013",
+  "data_file": "data.csv",
+  "question": "What conclusion is supported for the association between exposure and outcome after accounting for baseline severity?",
+  "context": "Each row is one independent participant in an observational study. Baseline severity was measured before exposure and is associated with both exposure selection and outcome. The outcome is continuous.",
+  "variables": {
+    "exposure": "binary exposure",
+    "baseline": "pre-exposure severity",
+    "outcome": "continuous outcome"
+  },
+  "answer_options": {
+    "positive": "evidence supports a positive association",
+    "negative": "evidence supports a negative association",
+    "none": "evidence does not support a directional association"
+  }
+}

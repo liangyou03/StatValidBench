@@ -1,0 +1,17 @@
+{
+  "task_id": "study_082",
+  "data_file": "data.csv",
+  "question": "Is confidence in the first relationship response associated with observed menstrual-cycle length after accounting for the relationship rating?",
+  "context": "Each row is one participant. Two reported period-start dates permit calculation of an observed cycle length. Sure1 records confidence in a relationship response and Relationship is an ordinal relationship-rating item. The conclusion is associational.",
+  "variables": {
+    "Sure1": "certainty rating",
+    "Relationship": "ordinal relationship-rating item",
+    "StartDateofLastPeriod": "most recent period start date",
+    "StartDateofPeriodBeforeLast": "preceding period start date"
+  },
+  "answer_options": {
+    "positive": "evidence supports a positive association",
+    "negative": "evidence supports a negative association",
+    "none": "evidence does not support a directional association"
+  }
+}

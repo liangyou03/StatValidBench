@@ -1,0 +1,20 @@
+{
+  "analysis_status": "completed",
+  "answer_id": "<one answer_id listed in the task packet>",
+  "claim": "<one concise scientific sentence>",
+  "analysis_plan": {
+    "analysis_unit": "<what one independent unit represents>",
+    "estimand": "<quantity being estimated>",
+    "procedure": "<statistical procedure used>",
+    "design_checks": [
+      "<relevant design feature checked>"
+    ]
+  },
+  "evidence": [
+    {
+      "name": "<estimate, uncertainty, or decision statistic>",
+      "value": 0.0
+    }
+  ],
+  "failure_reason": null
+}

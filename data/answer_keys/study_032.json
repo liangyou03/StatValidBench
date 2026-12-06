@@ -1,0 +1,8 @@
+{
+  "accepted_answers": [
+    "meets_target"
+  ],
+  "auc_threshold": 0.6,
+  "evaluator": "group_validation",
+  "kind": "simulation"
+}

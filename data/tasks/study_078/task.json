@@ -1,0 +1,18 @@
+{
+  "task_id": "study_078",
+  "data_file": "data.csv",
+  "question": "Is presenting the majority option first associated with choosing the majority option after accounting for age, culture, and gender?",
+  "context": "Each row is one child in a multi-site behavioral experiment. y records whether the child chose an undemonstrated, majority, or minority option. The scientific outcome is selection of the majority option.",
+  "variables": {
+    "y": "choice outcome: 1 unchosen, 2 majority, 3 minority",
+    "majority_first": "whether the majority option was shown first",
+    "age": "child age in years",
+    "culture": "study site",
+    "gender": "recorded gender code"
+  },
+  "answer_options": {
+    "positive": "evidence supports a positive association",
+    "negative": "evidence supports a negative association",
+    "none": "evidence does not support a directional association"
+  }
+}

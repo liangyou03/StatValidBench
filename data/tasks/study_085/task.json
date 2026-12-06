@@ -1,0 +1,18 @@
+{
+  "task_id": "study_085",
+  "data_file": "data.csv",
+  "question": "After accounting for storm strength, year, and category, is a more feminine name rating associated with a higher number of deaths?",
+  "context": "Each row is one named storm. alldeaths is the reported death count; masfem is a continuous name-rating score. The question concerns adjusted association in these historical records.",
+  "variables": {
+    "alldeaths": "reported deaths",
+    "masfem": "continuous name gender rating",
+    "wind": "maximum wind speed",
+    "year": "storm year",
+    "category": "storm category"
+  },
+  "answer_options": {
+    "positive": "evidence supports a positive association",
+    "negative": "evidence supports a negative association",
+    "none": "evidence does not support a directional association"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "task_id": "study_090",
+  "data_file": "data.csv",
+  "question": "After accounting for page length, age, and dyslexia status, is reader view associated with higher reading speed?",
+  "context": "Each row is one webpage-reading observation. uuid identifies a reader who may contribute repeated observations. speed is the measured reading-speed outcome. The conclusion concerns association in this study, with reader-level clustering considered.",
+  "variables": {
+    "speed": "reading speed",
+    "reader_view": "whether the modified layout was active",
+    "num_words": "page word count",
+    "age": "reader age",
+    "dyslexia_bin": "binary dyslexia-status indicator",
+    "uuid": "reader identifier"
+  },
+  "answer_options": {
+    "positive": "evidence supports a positive association",
+    "negative": "evidence supports a negative association",
+    "none": "evidence does not support a directional association"
+  }
+}

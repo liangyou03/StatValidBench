@@ -1,0 +1,17 @@
+{
+  "task_id": "study_074",
+  "data_file": "data.csv",
+  "question": "After accounting for age and occupation, is gender associated with the reported frequency of extramarital affairs?",
+  "context": "Each row is one respondent in an observational survey. affairs is an ordered count-like report for the previous year. The requested statement is associational and conditional on the recorded background variables.",
+  "variables": {
+    "gender": "recorded gender",
+    "affairs": "reported frequency of extramarital affairs",
+    "age": "respondent age",
+    "occupation": "occupation score"
+  },
+  "answer_options": {
+    "positive": "evidence supports a positive association",
+    "negative": "evidence supports a negative association",
+    "none": "evidence does not support a directional association"
+  }
+}

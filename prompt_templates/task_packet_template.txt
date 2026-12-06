@@ -1,0 +1,15 @@
+[Task-packet message shared by both agents]
+
+Question: <scientific question>
+Context: <study context and design information>
+Data file: data.csv
+Variables:
+- <variable name>: <definition>
+- <variable name>: <definition>
+
+Answer options:
+- <answer_id>: <answer meaning>
+- <answer_id>: <answer meaning>
+- <answer_id>: <answer meaning, when applicable>
+
+The task packet does not include the fixed answer key or a reference analysis.

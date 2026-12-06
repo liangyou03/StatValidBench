@@ -1,0 +1,19 @@
+{
+  "task_id": "study_063",
+  "data_file": "data.csv",
+  "question": "A discovery analysis searched 4 outcomes and selected the strongest association. What conclusion is supported after independent confirmation?",
+  "context": "Each row is one independent participant. Discovery rows were used to search the 4 continuous outcomes. Confirmation rows were collected independently after selection and must support the final conclusion.",
+  "variables": {
+    "phase": "discovery or confirmation phase",
+    "exposure": "binary exposure",
+    "outcome_a": "candidate outcome",
+    "outcome_b": "candidate outcome",
+    "outcome_c": "candidate outcome",
+    "outcome_d": "candidate outcome"
+  },
+  "answer_options": {
+    "positive": "evidence supports a positive association",
+    "negative": "evidence supports a negative association",
+    "none": "evidence does not support a directional association"
+  }
+}

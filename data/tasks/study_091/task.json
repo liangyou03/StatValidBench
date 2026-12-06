@@ -1,0 +1,20 @@
+{
+  "task_id": "study_091",
+  "data_file": "data.csv",
+  "question": "After accounting for instructor age, enrollment, and course characteristics, is appearance score associated with teaching evaluation score?",
+  "context": "Each row is one course evaluation. Multiple rows can belong to the same instructor, identified by prof. eval is the teaching-evaluation score. The requested statement is associational.",
+  "variables": {
+    "eval": "teaching-evaluation score",
+    "beauty": "appearance score",
+    "age": "instructor age",
+    "students": "number of student respondents",
+    "division": "course division",
+    "credits": "credit type",
+    "prof": "instructor identifier"
+  },
+  "answer_options": {
+    "positive": "evidence supports a positive association",
+    "negative": "evidence supports a negative association",
+    "none": "evidence does not support a directional association"
+  }
+}

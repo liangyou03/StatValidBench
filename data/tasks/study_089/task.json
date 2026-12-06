@@ -1,0 +1,18 @@
+{
+  "task_id": "study_089",
+  "data_file": "data.csv",
+  "question": "After accounting for tool type and sex, is age associated with a higher nut-opening rate?",
+  "context": "Each row is one observed nut-opening attempt. nuts_opened is a count and seconds is the observation duration. hammer records the tool type. The conclusion concerns an adjusted associational rate comparison.",
+  "variables": {
+    "nuts_opened": "number of nuts opened",
+    "seconds": "observation duration",
+    "age": "chimpanzee age",
+    "hammer": "tool type",
+    "sex": "recorded sex"
+  },
+  "answer_options": {
+    "positive": "evidence supports a positive association",
+    "negative": "evidence supports a negative association",
+    "none": "evidence does not support a directional association"
+  }
+}

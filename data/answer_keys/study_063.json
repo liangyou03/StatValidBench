@@ -1,0 +1,13 @@
+{
+  "accepted_answers": [
+    "negative"
+  ],
+  "evaluator": "post_selection",
+  "kind": "simulation",
+  "outcomes": [
+    "outcome_a",
+    "outcome_b",
+    "outcome_c",
+    "outcome_d"
+  ]
+}

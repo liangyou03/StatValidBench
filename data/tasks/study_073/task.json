@@ -1,0 +1,17 @@
+{
+  "task_id": "study_073",
+  "data_file": "data.csv",
+  "question": "After accounting for age and time married, is having children associated with the reported frequency of extramarital affairs?",
+  "context": "Each row is one respondent in an observational survey. affairs is an ordered count-like report for the previous year. The requested statement is associational and conditional on age and years married.",
+  "variables": {
+    "children": "whether the marriage includes children",
+    "affairs": "reported frequency of extramarital affairs",
+    "age": "respondent age",
+    "yearsmarried": "years married"
+  },
+  "answer_options": {
+    "positive": "evidence supports a positive association",
+    "negative": "evidence supports a negative association",
+    "none": "evidence does not support a directional association"
+  }
+}

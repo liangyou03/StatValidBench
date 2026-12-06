@@ -1,0 +1,4 @@
+The simulation data were generated for this benchmark. The archived public
+tables are included only for anonymous peer review and reproducibility
+assessment. Their use and redistribution remain subject to the licenses of the
+original data sources cited in the manuscript.

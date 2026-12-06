@@ -1,0 +1,11 @@
+{
+  "accepted_answers": [
+    "negative"
+  ],
+  "evaluator": "subgroup",
+  "kind": "simulation",
+  "weights": [
+    0.5,
+    0.5
+  ]
+}

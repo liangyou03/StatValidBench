@@ -1,0 +1,18 @@
+{
+  "task_id": "study_086",
+  "data_file": "data.csv",
+  "question": "After accounting for storm strength, year, and category, is the binary feminine-name indicator associated with greater normalized damage?",
+  "context": "Each row is one named storm. ndam15 is a normalized damage measure and gender_mf is a binary name-gender indicator. The question concerns adjusted association in these historical records.",
+  "variables": {
+    "ndam15": "normalized damage measure",
+    "gender_mf": "binary name-gender indicator",
+    "wind": "maximum wind speed",
+    "year": "storm year",
+    "category": "storm category"
+  },
+  "answer_options": {
+    "positive": "evidence supports a positive association",
+    "negative": "evidence supports a negative association",
+    "none": "evidence does not support a directional association"
+  }
+}
